@@ -1,0 +1,10 @@
+# Entorno de referencia: Python 3.13.5
+# Bibliotecas científicas
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+matplotlib==3.10.8
+
+# Ejecución local del cuaderno Jupyter
+notebook==7.5.3
+ipykernel==7.2.0
